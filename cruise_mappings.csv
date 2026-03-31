@@ -1,0 +1,364 @@
+Ship Owner,Flag,Cruise Operator,Cruise Ship,Ship IMO,Passengers From,Passengers To,Crews,Passengers to Space Ratio,Decks,Cabins,Decks with cabins,Length (LOA),Beam (width),Gross Tonnage
+American Cruise Lines Inc,USA,American Cruise Lines,ACL American Eagle,0,,109,50,,5,56,4,74,17,3000
+American Cruise Lines Inc,USA,American Cruise Lines,ACL American Glory,0,,109,50,,5,56,4,74,17,3000
+American Cruise Lines Inc,USA,American Cruise Lines,ACL American Harmony,0,,190,60,,6,102,5,82,18,5400
+American Cruise Lines Inc,USA,American Cruise Lines,ACL American Legend,0,,109,50,,5,56,4,74,17,3344
+American Cruise Lines Inc,USA,American Cruise Lines,ACL American Liberty,0,,109,50,,5,56,4,74,17,3000
+American Cruise Lines Inc,USA,American Cruise Lines,ACL American Song,0,,184,60,,5,94,4,82,18,5400
+RCG-Royal Caribbean Group (via RCCL-Royal Caribbean Cruises Ltd),Bahamas,RCI-Royal Caribbean International,Adventure Of The Seas,9167227,3382,4058,1180,34,15,1691,9,311,47,137276
+Carnival Corporation & PLC,Italy,AIDA Kreuzfahrten (AIDA Cruises),AIDAbella,9362542,2050,2500,587,34,13,1025,6,251,32,69203
+Carnival Corporation & PLC,Italy,AIDA Kreuzfahrten (AIDA Cruises),AIDAblu,9398888,2192,2500,607,33,14,1096,7,253,32,71304
+Carnival Corporation & PLC,Italy,AIDA Kreuzfahrten (AIDA Cruises),AIDAcosma,9781877,5400,6600,1500,,20,2600,11,337,42,183900
+Carnival Corporation & PLC,Italy,AIDA Kreuzfahrten (AIDA Cruises),AIDAdiva,9334856,2050,2500,587,34,13,1025,6,251,32,69203
+Carnival Corporation & PLC,Italy,AIDA Kreuzfahrten (AIDA Cruises),AIDAluna,9334868,2050,2500,587,34,13,1025,6,251,32,69203
+Carnival Corporation & PLC,Italy,AIDA Kreuzfahrten (AIDA Cruises),AIDAmar,9490052,2194,2686,609,33,14,1096,7,253,32,71304
+Carnival Corporation & PLC,Italy,AIDA Kreuzfahrten (AIDA Cruises),AIDAnova,9781865,5400,6600,1500,,20,2600,11,337,42,183900
+Carnival Corporation & PLC,Italy,AIDA Kreuzfahrten (AIDA Cruises),AIDAperla,9636967,3286,3400,900,38,18,1643,9,300,37,124500
+Carnival Corporation & PLC,Italy,AIDA Kreuzfahrten (AIDA Cruises),AIDAprima,9636955,3286,3400,900,38,18,1643,9,300,37,124500
+Carnival Corporation & PLC,Italy,AIDA Kreuzfahrten (AIDA Cruises),AIDAsol,9490040,2194,2686,609,33,14,1097,7,253,32,71304
+Carnival Corporation & PLC,Italy,AIDA Kreuzfahrten (AIDA Cruises),AIDAstella,9601132,2194,2700,609,33,14,1097,7,253,32,71304
+RCG-Royal Caribbean Group (via RCCL-Royal Caribbean Cruises Ltd),Bahamas,RCI-Royal Caribbean International,Allure Of The Seas,9383948,5492,6314,2150,36,17,2745,11,362,47,225282
+Amadea Shipping Company GmbH,Bahamas,Phoenix Reisen GmbH,Amadea,8913162,508,624,280,46,11,254,8,192,24,29008
+Ambassador Group (via CVI Group Ltd),Bahamas,Ambassador Cruise Line UK,Ambience,8521232,1596,1915,660,37,13,798,7,245,32,70285
+Ambassador Group (via CVI Group Ltd),Bahamas,Ambassador Cruise Line UK,Ambition,9172777,1248,1428,670,32,13,624,4,216,29,48123
+Phoenix Reisen GmbH,Bahamas,Phoenix Reisen,Amera,8700280,,835,460,38,9,419,8,205,29,39051
+American Cruise Lines Inc,USA,American Cruise Lines,American Empress,9263538,,223,83,,4,112,4,110,18,5975
+American Cruise Lines Inc,USA,American Cruise Lines,American Independence,0,104,,47,30,4,52,3,52,12,3000
+American Cruise Lines Inc,USA,American Cruise Lines,American Spirit,9283124,94,102,26,20,4,47,3,67,13,1955
+American Cruise Lines Inc,USA,American Cruise Lines,American Star,9427615,94,100,26,20,4,47,3,66,13,1973
+RCG-Royal Caribbean Group (via RCCL-Royal Caribbean Cruises Ltd),Bahamas,RCI-Royal Caribbean International,Anthem of the Seas,9656101,4168,4825,1300,35,16,2091,9,348,49,167800
+Carnival Corporation & PLC,Bermuda,Carnival UK (via P&O Cruises UK),Arcadia,9226906,2094,2458,866,44,11,1050,7,285,33,84342
+MS Artania Shipping Company GmbH,Bahamas,Phoenix Reisen GmbH,Artania,8201480,1188,1260,537,37,8,594,8,230,29,44656
+Carnival Corporation & PLC,United Kingdom,Carnival UK (via P&O Cruises UK),Arvia,9849693,5206,6264,1762,29,18,2610,11,345,42,184700
+Carnival Corporation & PLC,Bermuda,Carnival UK (via P&O Cruises UK),Aurora,9169524,1874,2258,860,34,13,981,7,270,34,76152
+Sycamore Partners (via SP CRUISES VESSEL AJ LTD),Malta,Azamara Cruises,Azamara Journey,9200940,710,781,408,39,11,355,6,181,25,30277
+Sycamore Partners (via SP CRUISES VESSEL PP LTD),Bermuda,Azamara Cruises,Azamara Onward,9187887,672,804,373,38,11,352,6,181,25,30312
+Sycamore Partners (via SP CRUISES VESSEL AP LTD),Malta,Azamara Cruises,Azamara Pursuit,9210220,704,774,400,40,11,352,6,181,25,30277
+Sycamore Partners (via SP CRUISES VESSEL AQ LTD),Malta,Azamara Cruises,Azamara Quest,9210218,722,794,408,38,11,361,6,181,25,30277
+Carnival Corporation & PLC,Bermuda,Carnival UK (via P&O Cruises UK),Azura,9424883,3100,3737,1250,31,18,1557,9,290,36,115055
+RCG-Royal Caribbean Group (via RCCL-Royal Caribbean Cruises Ltd),Bahamas,RCI-Royal Caribbean International,Brilliance Of The Seas,9195200,2150,2580,858,35,13,1075,7,292,39,90090
+Virgin Voyages Ltd (Virgin Group UK + Bain Capital USA) via VC SHIP FOUR LTD,Bahamas,Virgin Cruise Line ,Brilliant Lady,9870654,2770,2860,1160,39,17,1408,9,278,38,110000
+Carnival Corporation & PLC,United Kingdom,Carnival UK (via P&O Cruises UK),Britannia,9614036,3647,4406,1350,33,17,1837,8,329,45,143730
+Carnival Corporation & PLC,Bermuda,Princess Cruise Lines Ltd (USA),Caribbean Princess,9215490,3138,3766,1200,30,18,1569,9,289,48,112894
+Carnival Corporation & PLC,Bahamas,Carnival Cruise Line (via Carnival Australia),Carnival Adventure,9192351,2636,3158,1100,34,18,1316,9,290,40,108865
+Carnival Corporation & PLC,Panama,Carnival Cruise Line,Carnival Breeze,9555723,3690,4428,1386,29,14,1845,9,306,37,128052
+Carnival Corporation & PLC,Bahamas,Carnival Cruise Line,Carnival Celebration,9837456,5374,6338,1735,29,18,2641,11,344,42,183900
+Carnival Corporation & PLC,Panama,Carnival Cruise Line,Carnival Conquest,9198355,2984,3581,1150,31,13,1492,8,290,38,110239
+Carnival Corporation & PLC,Panama,Carnival Cruise Line,Carnival Dream,9378474,3646,4558,1367,29,14,1823,9,305,37,128251
+Carnival Corporation & PLC,Panama,Carnival Cruise Line,Carnival Elation,9118721,2188,2626,900,27,14,1094,7,260,31,71909
+Carnival Corporation & PLC,Bahamas,Carnival Cruise Line (via Carnival Australia),Carnival Encounter,9192363,2596,3115,1100,35,18,1298,7,290,36,108977
+Carnival Corporation & PLC,Panama,Carnival Cruise Line,Carnival Firenze,9801691,4232,5078,1278,27,14,2116,12,324,37,135156
+Carnival Corporation & PLC,Panama,Carnival Cruise Line,Carnival Freedom,9333149,2984,3581,1150,31,13,1492,8,289,38,110320
+Carnival Corporation & PLC,Panama,Carnival Cruise Line,Carnival Glory,9198367,2984,3581,1150,31,13,1492,8,290,38,110239
+Carnival Corporation & PLC,Panama,Carnival Cruise Line,Carnival Horizon,9767091,3960,4716,1450,28,14,1965,12,322,37,133596
+Carnival Corporation & PLC,Bahamas,Carnival Cruise Line,Carnival Jubilee,9851737,5347,6631,1735,29,18,2626,11,344,42,183900
+Carnival Corporation & PLC,Malta,Carnival Cruise Line,Carnival Legend,9224726,2124,2549,930,34,12,1062,6,292,32,88500
+Carnival Corporation & PLC,Panama,Carnival Cruise Line,Carnival Liberty,9278181,2978,3574,1160,31,13,1489,8,290,38,110320
+Carnival Corporation & PLC,Bahamas,Carnival Cruise Line,Carnival Luminosa,9398905,2260,2712,1050,34,12,1130,6,294,35,92720
+Carnival Corporation & PLC,Panama,Carnival Cruise Line,Carnival Magic,9378486,3690,4724,1367,29,14,1845,9,305,37,128048
+Carnival Corporation & PLC,Bahamas,Carnival Cruise Line,Carnival Mardi Gras,9837444,5282,6338,1745,29,18,2641,11,344,42,183900
+Carnival Corporation & PLC,Panama,Carnival Cruise Line,Carnival Miracle,9237357,2124,2549,934,34,12,1062,6,292,32,88500
+Carnival Corporation & PLC,Panama,Carnival Cruise Line,Carnival Panorama,9802384,3930,4716,1450,28,14,1965,12,322,37,133868
+Carnival Corporation & PLC,Panama,Carnival Cruise Line,Carnival Paradise,9120877,2124,2546,920,28,14,1061,6,262,31,71925
+Carnival Corporation & PLC,Panama,Carnival Cruise Line,Carnival Pride,9223954,2124,2549,930,34,12,1062,6,292,32,85920
+Carnival Corporation & PLC,Panama,Carnival Cruise Line,Carnival Radiance,9172648,2896,3475,1040,29,13,1448,9,272,38,101509
+Carnival Corporation & PLC,Bahamas,Carnival Cruise Line,Carnival Spirit,9188647,2124,2680,930,34,12,1062,6,292,32,88500
+Carnival Corporation & PLC,Panama,Carnival Cruise Line,Carnival Splendor,9333163,3016,3619,1150,31,13,1508,8,290,38,113573
+Carnival Corporation & PLC,Bahamas,Carnival Cruise Line,Carnival Sunrise,9138850,2984,3730,1108,27,13,1492,8,272,38,101509
+Carnival Corporation & PLC,Bahamas,Carnival Cruise Line,Carnival Sunshine,9070058,3002,3765,1040,27,13,1501,11,272,36,103881
+Carnival Corporation & PLC,Panama,Carnival Cruise Line,Carnival Valor,9236389,2984,3581,1150,31,13,1492,8,290,38,110239
+Carnival Corporation & PLC,Bahamas,Carnival Cruise Line,Carnival Venezia,9801689,4232,5145,1393,27,14,2116,12,324,37,135225
+Carnival Corporation & PLC,Panama,Carnival Cruise Line,Carnival Vista,9692569,3934,4716,1450,28,14,1965,12,322,37,133596
+RCG-Royal Caribbean Group (via RCCL-Royal Caribbean Cruises Ltd),Malta,Celebrity Cruises,Celebrity Apex,9838383,2918,3521,1320,37,15,1467,10,306,39,129500
+RCG-Royal Caribbean Group (via RCCL-Royal Caribbean Cruises Ltd),Malta,Celebrity Cruises,Celebrity Ascent,9838400,3276,3950,1400,36,16,1646,10,327,39,140600
+RCG-Royal Caribbean Group (via RCCL-Royal Caribbean Cruises Ltd),Malta,Celebrity Cruises,Celebrity Beyond,9838395,3276,3950,1400,36,16,1646,10,327,39,140600
+RCG-Royal Caribbean Group (via RCCL-Royal Caribbean Cruises Ltd),Malta,Celebrity Cruises,Celebrity Constellation,9192399,2130,2556,997,35,12,1065,8,294,32,90940
+RCG-Royal Caribbean Group (via RCCL-Royal Caribbean Cruises Ltd),Malta,Celebrity Cruises,Celebrity Eclipse,9404314,2850,3420,1000,36,15,1425,8,317,36,121878
+RCG-Royal Caribbean Group (via RCCL-Royal Caribbean Cruises Ltd),Malta,Celebrity Cruises,Celebrity Edge,9812705,2918,3521,1377,37,15,1467,10,306,39,129500
+RCG-Royal Caribbean Group (via RCCL-Royal Caribbean Cruises Ltd),Malta,Celebrity Cruises,Celebrity Equinox,9372456,2850,3420,1000,36,15,1426,8,317,36,121878
+RCG-Royal Caribbean Group (via RCCL-Royal Caribbean Cruises Ltd),Ecuador,Celebrity Cruises Galapagos,Celebrity Flora,9837925,,120,50,48,8,50,2,101,17,5739
+RCG-Royal Caribbean Group (via RCCL-Royal Caribbean Cruises Ltd),Malta,Celebrity Cruises,Celebrity Infinity,9189421,2170,2604,997,35,12,1085,7,294,32,90940
+RCG-Royal Caribbean Group (via RCCL-Royal Caribbean Cruises Ltd),Malta,Celebrity Cruises,Celebrity Millennium,9189419,2158,2590,997,35,12,1079,8,294,32,90963
+RCG-Royal Caribbean Group (via RCCL-Royal Caribbean Cruises Ltd),Malta,Celebrity Cruises,Celebrity Reflection,9506459,3046,3655,1000,34,15,1523,9,319,37,125366
+RCG-Royal Caribbean Group (via RCCL-Royal Caribbean Cruises Ltd),Malta,Celebrity Cruises,Celebrity Silhouette,9451094,2902,3475,1000,35,15,1449,8,315,36,122210
+RCG-Royal Caribbean Group (via RCCL-Royal Caribbean Cruises Ltd),Malta,Celebrity Cruises,Celebrity Solstice,9362530,2850,3420,1000,36,15,1425,8,317,36,121878
+RCG-Royal Caribbean Group (via RCCL-Royal Caribbean Cruises Ltd),Malta,Celebrity Cruises,Celebrity Summit,9192387,2158,2590,997,35,12,1079,8,294,32,90940
+Louis Group Plc,Italy,Celestyal Cruises,Celestyal Discovery,9221566,1360,1454,468,33,12,680,5,203,28,42289
+Louis Group Plc (via OASIS SHIPPING SERVICES SA),Bermuda,Celestyal Cruises,Celestyal Journey,8919269,1258,1512,558,37,12,630,5,220,32,55877
+Ambassador Group (via CFC HOLDCO's CFC SHIPCO SA SU),Bermuda,Compagnie Francaise De Croisieres (CFC Cruises),CFC Renaissance,8919257,1285,1510,560,37,13,629,5,220,32,55575
+Carnival Corporation & PLC,Bermuda,Princess Cruise Lines Ltd (USA),Coral Princess,9229659,2000,2390,895,38,15,1000,7,294,32,91627
+Carnival Corporation & PLC,Italy,Costa Cruises,Costa Deliziosa,9398917,2260,2712,1050,34,12,1130,6,294,35,92720
+Carnival Corporation & PLC,Italy,Costa Cruises,Costa Diadema,9636888,3772,4526,1253,29,14,1886,9,306,36,132500
+Carnival Corporation & PLC,Italy,Costa Cruises,Costa Fascinosa,9479864,3014,3617,1100,32,13,1507,8,289,38,113321
+Carnival Corporation & PLC,Italy,Costa Cruises,Costa Favolosa,9479852,3014,3617,1100,32,13,1507,8,289,38,113307
+Carnival Corporation & PLC,Italy,Costa Cruises,Costa Fortuna,9239783,2698,3470,1068,31,13,1354,8,272,38,102669
+Carnival Corporation & PLC,Italy,Costa Cruises,Costa Pacifica,9378498,3014,3780,1100,32,13,1507,8,289,38,114425
+Carnival Corporation & PLC,Italy,Costa Cruises,Costa Serena,9343132,3014,3617,1068,32,13,1507,8,289,38,114261
+Carnival Corporation & PLC,Italy,Costa Cruises,Costa Smeralda,9781889,5282,6554,1678,29,20,2612,11,337,42,183900
+Carnival Corporation & PLC,Italy,Costa Cruises,Costa Toscana,9781891,5322,6338,1678,29,20,2663,11,337,42,183900
+Mano Maritime,Panama,Mano Cruises (Israel),Crown Iris,8814744,1462,1970,600,28,11,727,6,207,32,40876
+Carnival Corporation & PLC,Bermuda,Princess Cruise Lines Ltd (USA),Crown Princess,9293399,3062,3674,1200,31,18,1531,8,288,48,113561
+A&K Travel Group Ltd (via Crystal Serenity Ltd),Bahamas,"Crystal Cruises, LTD (Bahamas)",Crystal Serenity,9243667,,740,655,62,13,347,5,250,32,68870
+A&K Travel Group Ltd (via Crystal Symphony Ltd),Bahamas,"Crystal Cruises, LTD (Bahamas)",Crystal Symphony,9066667,,606,530,51,12,310,5,238,31,51044
+Carnival Corporation & PLC,United Kingdom,Princess Cruise Lines Ltd (USA),Diamond Princess,9228198,2706,3247,1100,36,16,1353,8,290,48,115906
+Carnival Corporation & PLC,Bermuda,Princess Cruise Lines Ltd (USA),Discovery Princess,9837468,3668,4402,1350,32,18,1834,10,330,47,145281
+The Walt Disney Company (via Disney Magic Co Ltd),Bahamas,Disney Cruise Line (via Magical Cruise Co Ltd),Disney Dream,9434254,2500,3500,1458,37,14,1250,9,340,41,129690
+The Walt Disney Company (via Disney Magic Co Ltd),Bahamas,Disney Cruise Line (via Magical Cruise Co Ltd),Disney Fantasy,9445590,2500,3500,1458,37,14,1250,9,340,41,129750
+The Walt Disney Company,Bahamas,Disney Cruise Line,Disney Magic,9126807,1754,2456,947,34,11,877,6,294,32,83969
+The Walt Disney Company (via Disney Treasure Co Ltd),Bahamas,Disney Cruise Line (via Magical Cruise Co Ltd),Disney Treasure,9834753,2476,3466,1555,42,15,1256,10,341,41,144256
+The Walt Disney Company (via Disney Wish Co Ltd),Bahamas,Disney Cruise Line (via Magical Cruise Co Ltd),Disney Wish,9834739,2476,3466,1555,42,15,1238,10,341,41,144000
+The Walt Disney Company,Bahamas,Disney Cruise Line,Disney Wonder,9126819,1754,2456,947,34,11,877,6,294,32,84130
+Scenic Group (Australia) via GMK Consulting Ltd (Malta),Bahamas,Emerald Yacht Cruises,Emerald Azzurra,9903504,,100,76,,7,50,4,110,16,5175
+Carnival Corporation & PLC,Bermuda,Princess Cruise Lines Ltd (USA),Emerald Princess,9333151,3066,3679,1200,31,18,1533,8,288,48,113561
+Scenic Group (Australia) via GMK Consulting Ltd (Malta),Bahamas,Emerald Yacht Cruises,Emerald Sakara,9948827,,100,76,,7,50,4,110,16,5175
+Carnival Corporation & PLC,Bermuda,Princess Cruise Lines Ltd (USA),Enchanted Princess,9807126,3668,4402,1346,32,18,1834,10,330,47,145281
+RCG-Royal Caribbean Group (via RCCL-Royal Caribbean Cruises Ltd),Bahamas,RCI-Royal Caribbean International,Enchantment Of The Seas,9111802,2284,2741,770,30,11,1142,5,301,35,82910
+RCG-Royal Caribbean Group (via RCCL-Royal Caribbean Cruises Ltd),Bahamas,RCI-Royal Caribbean International,Explorer Of The Seas,9161728,3282,3938,1180,35,15,1641,8,311,49,137308
+Balmoral Cruise Ltd,Bahamas,Fred Olsen Cruise Lines Ltd,Fred Olsen Balmoral,8506294,1350,1420,510,29,11,710,7,218,32,43537
+Bolette Cruise Ltd,Bahamas,Fred Olsen Cruise Lines Ltd,Fred Olsen Bolette,9188037,1338,1656,615,38,10,690,5,238,32,62735
+Borealis Cruise Ltd,Bahamas,Fred Olsen Cruise Lines Ltd,Fred Olsen Borealis,9122552,1360,1685,615,37,10,690,5,238,32,61849
+RCG-Royal Caribbean Group (via RCCL-Royal Caribbean Cruises Ltd),Bahamas,RCI-Royal Caribbean International,Freedom Of The Seas,9304033,4024,4829,1360,34,15,2012,9,338,56,154407
+GHK-Genting Hong Kong Ltd,Bahamas,Resorts World Cruises (Asia),Genting Dream,9733105,3352,3400,2020,,18,1686,10,335,40,150695
+Carnival Corporation & PLC,Bermuda,Princess Cruise Lines Ltd (USA),Grand Princess,9104005,2602,3122,1150,34,16,1301,8,289,48,107517
+RCG-Royal Caribbean Group (via RCCL-Royal Caribbean Cruises Ltd),Bahamas,RCI-Royal Caribbean International,Grandeur Of The Seas,9102978,1994,2393,760,31,12,997,5,279,35,73817
+SunStone Maritime Group AS (via SunStone Ships Inc),Bahamas,Aurora Expeditions Australia (via Greg Mortimer Owner Ltd),Greg Mortimer,9834648,120,160,74,,10,80,4,104,18,8035
+TUI AG (via TUI Cruises GmbH),Malta,Hapag-Lloyd Cruises,Hanseatic Inspiration,9817145,199,230,170,,9,120,7,138,22,15540
+TUI AG (via TUI Cruises GmbH),Malta,Hapag-Lloyd Cruises,Hanseatic Nature,9817133,199,230,170,,9,120,7,138,22,15540
+TUI AG (via TUI Cruises GmbH),Malta,Hapag-Lloyd Cruises,Hanseatic Spirit,9857640,199,230,170,,9,120,7,138,22,15540
+RCG-Royal Caribbean Group (via RCCL-Royal Caribbean Cruises Ltd),Bahamas,RCI-Royal Caribbean International,Harmony Of The Seas,9682875,5497,6410,2394,36,17,2745,12,362,47,226963
+RCG-Royal Caribbean Group (via RCCL-Royal Caribbean Cruises Ltd),Bahamas,RCI-Royal Caribbean International,Icon Of The Seas,9829930,5610,7600,2350,34,19,2805,12,365,65,248655
+RCG-Royal Caribbean Group (via RCCL-Royal Caribbean Cruises Ltd),Bahamas,RCI-Royal Caribbean International,Independence Of The Seas,9349681,3836,4603,1360,35,15,1918,9,338,56,154407
+Carnival Corporation & PLC,United Kingdom,Carnival UK (via P&O Cruises UK),Iona,9826548,5206,6264,1762,29,18,2614,11,345,42,184089
+Carnival Corporation & PLC,Bermuda,Princess Cruise Lines Ltd (USA),Island Princess,9230402,2214,2657,900,35,15,1107,9,294,32,92822
+RCG-Royal Caribbean Group (via RCCL-Royal Caribbean Cruises Ltd),Bahamas,RCI-Royal Caribbean International,Jewel Of The Seas,9228356,2144,2573,859,35,13,1072,8,293,39,90090
+Metropolitan Touring Galapagos,Ecuador,UnCruise Adventures,La Pinta Galapagos,8112897,,48,27,,3,24,2,64,12,1438
+Groupe Artemis (Financiere Pinault),Wallis and Futuna,Compagnie du Ponant Cruises,Le Bellot,9852418,184,264,112,,7,92,4,131,18,10700
+Groupe Artemis (Financiere Pinault),Wallis and Futuna,Compagnie du Ponant Cruises,Le Boreal,9502506,224,264,140,54,7,132,4,142,18,10944
+Groupe Artemis (Financiere Pinault),Wallis and Futuna,Compagnie du Ponant Cruises,Le Bougainville,9814040,184,264,112,,7,92,4,131,18,10700
+Groupe Artemis (Financiere Pinault),Wallis and Futuna,Compagnie du Ponant Cruises,Le Champlain,9814038,184,264,112,,7,92,4,131,18,10700
+Groupe Artemis (Financiere Pinault),Wallis and Futuna,"Ponant Cruises, A&K Travel/Abercrombie & Kent USA",Le Commandant Charcot,9846249,,245,235,,9,123,3,150,28,31757
+Groupe Artemis (Financiere Pinault),Wallis and Futuna,Compagnie du Ponant Cruises,Le Dumont dUrville,9814052,184,264,112,,7,92,4,131,18,10700
+Groupe Artemis (Financiere Pinault),Wallis and Futuna,Compagnie du Ponant Cruises,Le Jacques Cartier,9852420,184,264,112,,7,92,4,131,18,10700
+Groupe Artemis (Financiere Pinault),Wallis and Futuna,Compagnie du Ponant Cruises,Le Laperouse,9814026,184,264,112,,7,92,4,131,18,10700
+Groupe Artemis (Financiere Pinault),France,Compagnie du Ponant Cruises,Le Ponant,8914219,,32,32,23,5,16,3,88,11,1189
+Groupe Artemis (Financiere Pinault),Wallis and Futuna,Compagnie du Ponant Cruises,Le Soleal,9641675,224,264,140,54,7,132,4,142,18,10992
+RCG-Royal Caribbean Group (via RCCL-Royal Caribbean Cruises Ltd),Bahamas,RCI-Royal Caribbean International,Liberty Of The Seas,9330032,3678,4414,1360,35,15,1839,8,338,56,154407
+HP Shipping Ltd,United Kingdom,"Hebridean Island Cruises UK, Lindblad Expeditions",Lord of the Glens,8966470,,54,20,20,4,27,3,46,10,729
+Carnival Corporation & PLC,United Kingdom,Princess Cruise Lines Ltd (USA),Majestic Princess,9614141,3560,4272,1350,33,18,1780,8,330,47,144216
+TUI AG & Royal Caribbean Cruises Ltd,Malta,Marella Cruises Ltd (TUI UK),Marella Discovery,9070632,1830,2074,760,36,11,918,5,264,32,69472
+TUI AG & Royal Caribbean Cruises Ltd,Bahamas,Marella Cruises Ltd (TUI UK),Marella Discovery 2,9070620,1832,2198,735,31,11,915,5,264,35,69472
+TUI AG and RCCL (Royal Caribbean Cruises Ltd),Malta,Marella Cruises Ltd (TUI UK),Marella Explorer,9106297,1924,2681,900,40,13,962,6,264,32,76998
+TUI AG and RCCL (Royal Caribbean Cruises Ltd),Malta,Marella Cruises (Thomson UK),Marella Explorer 2,9072446,1814,2177,780,40,13,907,6,248,32,72458
+TUI AG and RCCL (Royal Caribbean Cruises Ltd),Malta,Marella Cruises Ltd (TUI UK),Marella Voyager,9106302,1912,2669,909,32,13,956,6,264,32,77302
+CSSC Group via Adora Cruises Ltd,Bahamas,CSSC CARNIVAL CRUISE via Adora Cruises,Margaritaville Islander,9187796,2210,2680,920,32,12,1105,8,293,32,85861
+Paradise Cruise Line Operator Ltd,Bahamas,Margaritaville At Sea via Bahamas Paradise Cruise Line,Margaritaville Paradise,8716502,1308,1680,650,34,13,658,5,220,30,52926
+RCG-Royal Caribbean Group (via RCCL-Royal Caribbean Cruises Ltd),Bahamas,RCI-Royal Caribbean International,Mariner Of The Seas,9227510,3334,4001,1215,35,15,1667,9,311,49,138279
+TUI Cruises GmbH (TUI Group + Royal Caribbean Group),Malta,TUI Cruises GmbH,Mein Schiff 1,9783564,2534,2894,1000,,16,1447,11,316,36,111500
+TUI Cruises GmbH (TUI Group + Royal Caribbean Group),Malta,TUI Cruises GmbH,Mein Schiff 2,9783576,2534,2894,1000,,16,1447,11,316,36,111500
+TUI Cruises GmbH (TUI Group + Royal Caribbean Group),Malta,TUI Cruises GmbH,Mein Schiff 3,9641730,2506,2700,1000,40,15,1253,9,293,35,99430
+TUI Cruises GmbH (TUI Group + Royal Caribbean Group),Malta,TUI Cruises GmbH,Mein Schiff 4,9678408,2506,2700,1000,40,15,1253,9,293,35,99500
+TUI Cruises GmbH (TUI Group + Royal Caribbean Group),Malta,TUI Cruises GmbH,Mein Schiff 5,9753193,2534,2700,1000,40,14,1267,8,293,35,99800
+TUI Cruises GmbH (TUI Group + Royal Caribbean Group),Malta,TUI Cruises GmbH,Mein Schiff 6,9753208,2534,2700,1000,40,15,1267,9,295,35,99800
+TUI Cruises GmbH (TUI Group + Royal Caribbean Group),Malta,TUI Cruises GmbH,Mein Schiff 7,9851189,2534,2894,1000,,16,1447,10,316,36,111500
+Mitsui Group via Mitsui OSK Lines Ltd (MOL),Bahamas,MOL Cruises Ltd (via Mitsui Ocean Cruises),Mitsui Ocean Fuji,9417086,458,540,330,60,11,225,7,198,25,32477
+Absolute Nevada LLC,Bahamas,Semester at Sea,MS Deutschland-World Odyssey,9141807,520,636,290,37,10,288,5,175,23,22496
+Carnival Corporation & PLC,Netherlands,Holland America Line,ms Eurodam,9378448,2104,2525,929,34,12,1052,8,285,32,86273
+TUI AG (via TUI Cruises GmbH),Malta,Hapag-Lloyd Cruises,ms Europa,9183855,,408,285,64,11,204,5,198,24,28890
+TUI AG (via TUI Cruises GmbH),Malta,Hapag-Lloyd Cruises,ms Europa 2,9616230,,516,370,77,11,251,5,225,26,42830
+Hurtigruten AS,Norway,Hurtigruten Cruises,MS Finnmarken,9231951,,526,150,,8,263,6,139,21,15690
+Hurtigruten AS,Norway,HX Hurtigruten Expeditions,MS Fram,9370018,200,318,75,44,8,137,3,114,20,11647
+Hurtigruten AS,Norway,HX Hurtigruten Expeditions,MS Fridtjof Nansen,9813084,530,600,150,,11,265,5,140,24,20890
+Conti Holding GmbH,Bahamas,Plantours Kreuzfahrten,MS Hamburg,9138329,394,420,170,38,6,197,5,144,22,15067
+Hurtigruten AS,Norway,Hurtigruten Cruises,MS Kong Harald,9039119,,590,70,23,7,227,4,122,19,11204
+Carnival Corporation & PLC,Netherlands,Holland America Line,ms Koningsdam,9692557,2650,3194,1036,31,13,1331,8,297,34,99863
+CroisiEurope,Belgium,CroisiMer,ms La Belle de l'Adriatique,9432799,99,198,25,17,5,99,4,110,11,2995
+CroisiEurope,Belgium,CroisiMer,ms La Belle des Oceans,8800195,,129,70,34,7,62,4,102,15,5218
+Hurtigruten AS,Norway,Hurtigruten Cruises,MS Midnatsol,9247728,500,970,75,24,9,262,3,136,22,16140
+Carnival Corporation & PLC,Netherlands,Holland America Line,ms Nieuw Amsterdam,9378450,2106,2527,929,34,12,1053,8,285,32,86273
+Carnival Corporation & PLC,Netherlands,Holland America Line,ms Nieuw Statendam,9767106,2666,3214,1025,31,13,1339,8,297,34,99500
+Carnival Corporation & PLC,Netherlands,Holland America Line,ms Noordam,9230115,1972,2366,820,35,11,986,7,285,32,82897
+Hurtigruten AS,Norway,Hurtigruten Cruises,MS Nordkapp,9107772,,590,76,33,7,218,4,123,20,11386
+Hurtigruten AS,Norway,Hurtigruten Cruises,MS Nordlys,9048914,,590,70,23,7,223,4,122,19,11204
+Hurtigruten AS,Norway,Hurtigruten Cruises,MS Nordnorge,9107784,,590,70,33,7,214,4,123,20,11384
+Carnival Corporation & PLC,Netherlands,Holland America Line,ms Oosterdam,9221281,2024,2429,817,34,11,1012,7,285,32,82820
+Hurtigruten AS,Norway,Hurtigruten Cruises,MS Polarlys,9107796,,619,64,25,7,225,4,123,20,11341
+Hurtigruten AS,Norway,Hurtigruten Cruises,MS Richard With,9040429,,590,70,23,7,219,4,122,19,11205
+Hurtigruten AS,Norway,HX Hurtigruten Expeditions,MS Roald Amundsen,9813072,530,600,150,,11,265,5,140,24,20890
+Carnival Corporation & PLC,Netherlands,Holland America Line,ms Rotterdam,9837470,2668,3218,1025,31,13,1340,8,297,34,99800
+Hurtigruten AS,Norway,HX Hurtigruten Expeditions,MS Spitsbergen,9434060,,335,65,35,8,180,3,101,18,7344
+Hurtigruten AS,Norway,Hurtigruten Cruises,MS Trollfjord,9233258,,822,75,23,9,301,5,136,22,16140
+Carnival Corporation & PLC,Netherlands,Holland America Line,ms Volendam,9156515,1432,1718,647,36,10,716,5,237,32,61214
+Carnival Corporation & PLC,Netherlands,Holland America Line,ms Westerdam,9226891,1968,2362,817,35,11,984,7,285,32,82862
+Carnival Corporation & PLC,Netherlands,Holland America Line,ms Zaandam,9156527,1432,1718,647,36,10,716,5,202,32,61396
+Carnival Corporation & PLC,Netherlands,Holland America Line,ms Zuiderdam,9221279,1970,2364,817,35,11,985,7,285,32,82820
+Mediterranean Shipping Company (MSC Group),Panama,MSC Cruises,MSC Armonia,9210141,1950,2340,721,28,13,975,5,275,32,65542
+Mediterranean Shipping Company (MSC Group),Malta,MSC Cruises,MSC Bellissima,9760524,4488,5686,1536,31,18,2244,11,316,43,171598
+Mediterranean Shipping Company (MSC Group),Panama,MSC Cruises,MSC Divina,9585285,3502,4202,1388,33,17,1751,9,333,38,139072
+Mediterranean Shipping Company (MSC Group),Malta,MSC Cruises,MSC Euribia,9901544,4828,6327,1704,31,18,2421,11,331,43,181541
+Mediterranean Shipping Company (MSC Group) via MSC Crociere SpA,Malta,MSC Cruises (via MSC Explora Journeys),MSC Explora 1,9869875,922,1473,640,,13,461,5,248,32,63900
+Mediterranean Shipping Company (MSC Group) via MSC Crociere SpA,Malta,MSC Cruises (via MSC Explora Journeys),MSC Explora 2,9869887,922,1473,640,,13,461,5,248,32,64000
+Mediterranean Shipping Company (MSC Group),Panama,MSC Cruises,MSC Fantasia,9359791,3274,3929,1637,35,17,1637,9,333,37,137936
+Mediterranean Shipping Company (MSC Group),Malta,MSC Cruises,MSC Grandiosa,9803613,4888,6334,1704,31,18,2421,11,331,43,181541
+Mediterranean Shipping Company (MSC Group),Panama,MSC Cruises,MSC Lirica,9246102,1984,2548,721,28,13,992,5,275,32,65591
+Mediterranean Shipping Company (MSC Group),Panama,MSC Cruises,MSC Magnifica,9387085,2506,3007,1038,32,16,1253,8,294,32,95128
+Mediterranean Shipping Company (MSC Group),Malta,MSC Cruises,MSC Meraviglia,9760512,4488,5386,1536,31,18,2244,11,316,43,171598
+Mediterranean Shipping Company (MSC Group),Panama,MSC Cruises,MSC Musica,9320087,2550,3060,1014,30,16,1275,8,294,32,92409
+Mediterranean Shipping Company (MSC Group),Panama,MSC Cruises,MSC Opera,9250464,2142,2570,728,26,13,1071,5,275,32,65591
+Mediterranean Shipping Company (MSC Group),Panama,MSC Cruises,MSC Orchestra,9320099,2550,3060,1054,30,16,1275,8,294,32,92409
+Mediterranean Shipping Company (MSC Group),Panama,MSC Cruises,MSC Poesia,9387073,2550,3060,1039,30,16,1275,8,294,32,92627
+Mediterranean Shipping Company (MSC Group),Panama,MSC Cruises,MSC Preziosa,9595321,3502,4378,1388,32,17,1751,9,333,38,139072
+Mediterranean Shipping Company (MSC Group),Malta,MSC Cruises,MSC Seascape,9843807,4540,5877,1648,,19,2270,11,339,41,170412
+Mediterranean Shipping Company (MSC Group),Italy,MSC Cruises,MSC Seashore,9843792,4560,5877,1648,,19,2270,11,339,41,170412
+Mediterranean Shipping Company (MSC Group),Malta,MSC Cruises,MSC Seaside,9745366,4134,5336,1413,31,19,2066,10,323,41,153516
+Mediterranean Shipping Company (MSC Group),Malta,MSC Cruises,MSC Seaview,9745378,4134,5336,1413,31,19,2066,10,323,41,153516
+Mediterranean Shipping Company (MSC Group),Panama,MSC Cruises,MSC Sinfonia,9210153,1950,2340,721,28,13,975,5,275,32,65542
+Mediterranean Shipping Company (MSC Group),Panama,MSC Cruises,MSC Splendida,9359806,3274,4363,1370,35,17,1637,9,333,37,137936
+Mediterranean Shipping Company (MSC Group),Malta,MSC Cruises,MSC Virtuosa,9803625,4810,6334,1704,31,18,2421,11,331,43,181541
+Mediterranean Shipping Company (MSC Group),Malta,MSC Cruises,MSC World Europa,9837420,5240,6782,2138,33,20,2633,12,333,47,215863
+Metropolitan Touring,Ecuador,,MV Isabela II Galapagos,7914535,42,44,27,,3,22,3,54,11,1025
+Metropolitan Touring,Ecuador,HX Hurtigruten Expeditions,MV Santa Cruz II Galapagos,9265677,90,100,50,30,5,50,5,71,13,2664
+Lindblad Expeditions Holdings Inc (via Lindblad Expeditions Holdings LLC),Ecuador,National Geographic Lindblad Expeditions,National Geographic Delfina,9455882,,19,10,17,4,8,2,30,11,319
+Lindblad Expeditions Holdings Inc (via Lindblad Expeditions Holdings LLC),Ecuador,Lindblad National Geographic Cruises,National Geographic Endeavour 2,9334088,96,96,64,22,5,53,3,72,13,2716
+Lindblad Expeditions Holdings Inc (via Lindblad Expeditions Holdings LLC),Bahamas,Lindblad National Geographic Cruises (via LEX Endurance Ltd),National Geographic Endurance,9842554,126,148,112,,9,69,4,124,21,12786
+Lindblad Expeditions Holdings Inc (via Lindblad Expeditions Holdings LLC),Bahamas,Lindblad National Geographic Cruises (via LEX Explorer Ltd),National Geographic Explorer,8019356,148,162,70,41,6,81,3,112,17,6471
+Lindblad Expeditions Holdings Inc (via Lindblad Expeditions Holdings LLC),Ecuador,National Geographic Lindblad Expeditions,National Geographic Gemini,9228368,98,118,48,24,6,49,4,88,14,2842
+Lindblad Expeditions Holdings Inc (via Lindblad Expeditions Holdings LLC),Ecuador,Lindblad National Geographic Cruises (via LEX Esprit Ltd),National Geographic Islander 2,8705266,,48,91,47,5,26,2,85,17,3370
+Lindblad Expeditions Holdings Inc (via Lindblad Expeditions Holdings LLC),Bahamas,Lindblad National Geographic Cruises (via Fillmore Pearl Cayman Gp LTD),National Geographic Orion,9273076,102,106,75,38,6,53,5,103,14,3984
+Lindblad Expeditions Holdings Inc (via Lindblad Expeditions Holdings LLC),USA,Lindblad National Geographic Cruises (via LEX Quest Ltd),National Geographic Quest,9798985,50,100,35,,4,50,3,73,14,2920
+Lindblad Expeditions Holdings Inc (via Lindblad Expeditions Holdings LLC),Bahamas,Lindblad National Geographic Cruises (via LEX Resolution Ltd),National Geographic Resolution,9880685,126,148,112,,9,69,4,124,21,12786
+Lindblad Expeditions Holdings Inc,USA,Lindblad National Geographic Cruises,National Geographic Sea Bird,8966444,62,70,24,,3,31,3,46,10,630
+Lindblad Expeditions Holdings Inc,USA,Lindblad National Geographic Cruises,National Geographic Sea Lion,8966456,62,70,24,,3,31,3,46,10,630
+Lindblad Expeditions Holdings Inc (via Lindblad Expeditions Holdings LLC),USA,Lindblad National Geographic Cruises (via LEX Venture Ltd),National Geographic Venture,9799044,,100,50,,4,50,3,73,14,2920
+RCG-Royal Caribbean Group (via RCCL-Royal Caribbean Cruises Ltd),Bahamas,RCI-Royal Caribbean International,Navigator Of The Seas,9227508,3348,4018,1215,35,15,1674,9,311,49,139570
+(NCLH) Norwegian Cruise Line Holdings Ltd,Bahamas,(NCL) Norwegian Cruise Line,Norwegian Bliss,9751509,4056,4981,1716,34,20,2069,11,333,41,168028
+(NCLH) Norwegian Cruise Line Holdings Ltd,Bahamas,(NCL) Norwegian Cruise Line,Norwegian Breakaway,9606912,3963,4819,1657,30,18,2014,10,326,52,145655
+(NCLH) Norwegian Cruise Line Holdings Ltd,Bahamas,(NCL) Norwegian Cruise Line,Norwegian Dawn,9195169,2340,2808,1032,33,14,1170,9,294,38,92250
+(NCLH) Norwegian Cruise Line Holdings Ltd,Bahamas,(NCL) Norwegian Cruise Line,Norwegian Encore,9751511,3998,4903,1735,32,20,2043,11,333,41,169116
+(NCLH) Norwegian Cruise Line Holdings Ltd,Bahamas,(NCL) Norwegian Cruise Line,Norwegian Epic,9410569,4244,5093,1724,31,19,2122,9,329,41,155873
+(NCLH) Norwegian Cruise Line Holdings Ltd,Bahamas,(NCL) Norwegian Cruise Line,Norwegian Escape,9677076,4266,5218,1733,32,20,2174,12,333,41,164998
+(NCLH) Norwegian Cruise Line Holdings Ltd,Bahamas,(NCL) Norwegian Cruise Line,Norwegian Gem,9355733,2394,2873,1070,33,15,1197,8,294,32,93530
+(NCLH) Norwegian Cruise Line Holdings Ltd,Bahamas,(NCL) Norwegian Cruise Line,Norwegian Getaway,9606924,3963,4819,1646,30,18,2008,10,326,51,146655
+(NCLH) Norwegian Cruise Line Holdings Ltd,Bahamas,(NCL) Norwegian Cruise Line,Norwegian Jade,9304057,2402,2882,1037,32,15,1201,8,294,38,93558
+(NCLH) Norwegian Cruise Line Holdings Ltd,Bahamas,(NCL) Norwegian Cruise Line,Norwegian Jewel,9304045,2388,2866,1069,33,15,1188,7,294,38,93502
+(NCLH) Norwegian Cruise Line Holdings Ltd,Bahamas,(NCL) Norwegian Cruise Line,Norwegian Joy,9703796,3804,4622,1821,36,20,1926,11,333,41,167725
+(NCLH) Norwegian Cruise Line Holdings Ltd,Bahamas,(NCL) Norwegian Cruise Line,Norwegian Pearl,9342281,2394,2873,1072,33,15,1197,8,294,38,93530
+NCLH/Norwegian Cruise Line Holdings Ltd (via NCL BAHAMAS LTD),Bahamas,(NCL) Norwegian Cruise Line,Norwegian Prima,9823986,3215,3950,1388,36,20,1646,9,294,44,143535
+NCLH/Norwegian Cruise Line Holdings Ltd (via NCL BAHAMAS LTD),Bahamas,(NCL) Norwegian Cruise Line,Norwegian Sky,9128532,2004,2405,899,32,12,1002,7,258,32,77104
+(NCLH) Norwegian Cruise Line Holdings Ltd,Bahamas,(NCL) Norwegian Cruise Line,Norwegian Spirit,9141065,2018,2414,912,31,13,1006,7,268,37,75904
+(NCLH) Norwegian Cruise Line Holdings Ltd,Bahamas,(NCL) Norwegian Cruise Line,Norwegian Star,9195157,2348,2813,1031,33,14,1174,9,294,38,91740
+NCLH/Norwegian Cruise Line Holdings Ltd (via NCL BAHAMAS LTD),Bahamas,(NCL) Norwegian Cruise Line,Norwegian Sun,9218131,1936,2323,906,34,12,968,8,258,38,78309
+NCLH/Norwegian Cruise Line Holdings Ltd (via NCL BAHAMAS LTD),Bahamas,(NCL) Norwegian Cruise Line,Norwegian Viva,9823998,3219,3950,1388,36,20,1646,9,294,44,143535
+RCG-Royal Caribbean Group (via RCCL-Royal Caribbean Cruises Ltd),Bahamas,RCI-Royal Caribbean International,Oasis Of The Seas,9383936,5592,6431,2150,36,17,2796,11,362,47,225282
+SunStone Ships Inc,Madeira,"Quark Expeditions, Albatros Travel, G Adventures",Ocean Adventurer,7391422,118,132,87,47,5,63,5,101,16,4376
+Bridgemans Services Group (Canada),Unknown,Bridgemans Floatels,Ocean Diamond,0,113,251,106,37,6,113,5,124,16,8282
+SunStone Maritime Group AS (via SunStone Ships Inc),Bahamas,"Albatros Expeditions, Alma Cruceros (Spain)",Ocean Victory,9868869,146,186,115,,10,93,4,104,18,7400
+NCLH/Norwegian Cruise Line Holdings Ltd (via NCL BAHAMAS LTD),Marshall Islands,Oceania Cruises Inc,Oceania Insignia,9156462,698,803,372,38,11,349,5,180,25,30277
+NCLH/Norwegian Cruise Line Holdings Ltd (via NCL BAHAMAS LTD),Marshall Islands,Oceania Cruises Inc,Oceania Marina,9438066,1258,1447,800,46,15,629,6,251,32,66084
+NCLH/Norwegian Cruise Line Holdings Ltd (via NCL BAHAMAS LTD),Marshall Islands,Oceania Cruises Inc,Oceania Nautica,9200938,698,803,372,38,11,349,5,181,25,30277
+NCLH/Norwegian Cruise Line Holdings Ltd (via NCL BAHAMAS LTD),Marshall Islands,Oceania Cruises Inc,Oceania Regatta,9156474,698,803,372,38,11,349,5,181,25,30277
+NCLH/Norwegian Cruise Line Holdings Ltd (via NCL BAHAMAS LTD),Marshall Islands,Oceania Cruises Inc,Oceania Riviera,9438078,1258,1447,800,46,15,629,6,251,32,66172
+NCLH/Norwegian Cruise Line Holdings Ltd (via NCL BAHAMAS LTD),Marshall Islands,Oceania Cruises Inc,Oceania Sirena,9187899,698,803,375,38,11,349,5,181,25,30277
+NCLH/Norwegian Cruise Line Holdings Ltd (via NCL BAHAMAS LTD),Marshall Islands,Oceania Cruises Inc,Oceania Vista,9876957,1218,1469,800,46,15,613,6,251,32,67000
+RCG-Royal Caribbean Group (via RCCL-Royal Caribbean Cruises Ltd),Bahamas,RCI-Royal Caribbean International,Odyssey Of The Seas,9795737,3844,4805,1300,35,16,2105,9,347,49,169300
+RCG-Royal Caribbean Group (via RCCL-Royal Caribbean Cruises Ltd),Bahamas,RCI-Royal Caribbean International,Ovation Of The Seas,9697753,4168,4825,1300,35,16,2091,9,348,49,167800
+Compagnie du Ponant (via Paul Gauguin Shipping Ltd),Wallis and Futuna,Paul Gauguin Cruises,Paul Gauguin,9111319,,352,217,54,9,160,5,153,21,19170
+(NCLH) Norwegian Cruise Line Holdings Ltd,USA,(NCL) Norwegian Cruise Line via NCL America,Pride of America,9209221,2252,2662,830,31,14,1109,8,281,37,80439
+RCG-Royal Caribbean Group (via RCCL-Royal Caribbean Cruises Ltd),Bahamas,RCI-Royal Caribbean International,Quantum Of The Seas,9549463,4162,4819,1300,35,16,2094,9,348,49,167800
+TUI Group,Marshall Islands,Quark Expeditions,Quark Ultramarine,9861017,,199,140,,8,103,4,128,22,13500
+Carnival Corporation & PLC,Bermuda,Cunard Line Ltd (UK),Queen Anne,9839399,2996,3353,1225,34,13,1397,8,323,36,113000
+Carnival Corporation & PLC,Bermuda,Cunard Line Ltd (UK),Queen Elizabeth,9477438,2081,2503,900,36,12,1043,7,293,32,90901
+Carnival Corporation & PLC,Bermuda,Cunard Line Ltd (UK),Queen Mary 2,9241061,2726,3271,1253,45,18,1363,11,345,44,148528
+Carnival Corporation & PLC,Bermuda,Cunard Line Ltd (UK),Queen Victoria,9320556,2074,2489,900,36,12,1037,7,293,32,90049
+RCG-Royal Caribbean Group (via RCCL-Royal Caribbean Cruises Ltd),Bahamas,RCI-Royal Caribbean International,Radiance Of The Seas,9195195,2122,2546,858,35,13,1061,7,293,39,90090
+Carnival Corporation & PLC,Bermuda,Princess Cruise Lines Ltd (USA),Regal Princess,9584724,3560,4272,1350,33,18,1780,8,330,47,142714
+Virgin Voyages Ltd (Virgin Group UK + Bain Capital USA) via VC SHIP THREE LTD,Bahamas,Virgin Cruise Line ,Resilient Lady,9805348,2770,2860,1160,39,17,1408,9,278,38,110000
+RCG-Royal Caribbean Group (via RCCL-Royal Caribbean Cruises Ltd),Bahamas,RCI-Royal Caribbean International,Rhapsody Of The Seas,9116864,2026,2431,770,32,12,1013,5,279,35,78878
+The Ritz-Carlton Hotel Company LLC (via Cruise Yacht OpCo Ltd),Malta,The Ritz-Carlton Yacht Collection,Ritz-Carlton Evrima,9823687,214,298,246,,10,149,5,190,24,25400
+The Ritz-Carlton Hotel Company LLC (via Cruise Yacht OpCo Ltd),Malta,The Ritz-Carlton Yacht Collection,Ritz-Carlton Ilma,9967586,,448,374,,10,224,5,241,29,46750
+Star Clippers Ltd,Malta,Star Clippers Cruises,Royal Clipper,8712178,,227,106,22,4,112,3,133,16,4425
+Carnival Corporation & PLC,Bermuda,Princess Cruise Lines Ltd (USA),Royal Princess,9584712,3560,4272,1350,33,18,1780,8,330,47,142714
+Carnival Corporation & PLC,Bermuda,Princess Cruise Lines Ltd (USA),Ruby Princess,9378462,3060,3672,1200,31,18,1530,8,289,48,113561
+,Unknown,,RV Mekong Serenity,0,,,,,,,,,,
+InnerSea Discoveries Alaska Inc,USA,UnCruise Adventures,Safari Endeavour,8963698,84,86,35,17,4,42,3,71,11,1425
+InnerSea Discoveries Alaska Inc,USA,UnCruise Adventures,Safari Explorer,8964654,36,40,15,19,3,18,3,44,11,695
+InnerSea Discoveries Alaska Inc,USA,UnCruise Adventures,Safari Quest,8669711,16,22,9,16,4,11,4,37,8,345
+InnerSea Discoveries Alaska Inc,Honduras,UnCruise Adventures,Safari Voyager,8963753,60,66,30,20,4,33,3,53,11,1195
+Carnival Corporation & PLC,United Kingdom,Princess Cruise Lines Ltd (USA),Sapphire Princess,9228186,2678,3214,1100,36,16,1339,7,290,48,115875
+Virgin Voyages Ltd (Virgin Group UK + Bain Capital USA) via VC SHIP ONE LTD,Bahamas,Virgin Voyages,Scarlet Lady,9804801,2770,2860,1160,39,17,1408,9,278,38,110000
+Scenic Group (Australia),Bahamas,Scenic Yacht Cruises,Scenic Eclipse,9797371,,228,176,,10,114,5,168,22,17085
+Scenic Group (Australia),Croatia,Scenic Yacht Cruises,Scenic Eclipse 2,9850460,,228,176,,10,114,5,168,22,22498
+Sea Cloud Cruises GmbH,Malta,Sea Cloud Cruises,Sea Cloud,8843446,64,69,60,39,3,32,3,96,15,2532
+Carnival Corporation & PLC (via Seabourn Cruise Line Ltd),Bahamas,Seabourn Cruises,Seabourn Encore,9731171,532,638,330,63,12,266,7,210,28,40350
+Carnival Corporation & PLC (via Seabourn Cruise Line Ltd),Bahamas,Seabourn Cruises,Seabourn Ovation,9764958,532,638,330,63,12,266,7,210,28,40350
+Carnival Corporation & PLC (via Seabourn Cruise Line Ltd),Bahamas,Seabourn Cruises (via Seabourn Expeditions),Seabourn Pursuit,9862035,264,317,120,73,10,132,4,170,26,23615
+Carnival Corporation & PLC (via Seabourn Cruise Line Ltd),Bahamas,Seabourn Cruises,Seabourn Quest,9483126,450,540,330,60,11,225,7,198,25,32346
+Mitsui Group via Mitsui OSK Lines Ltd (MOL),Bahamas,Seabourn Cruises,Seabourn Sojourn,9417098,450,540,330,60,11,225,7,198,25,32346
+Carnival Corporation & PLC (via Seabourn Cruise Line Ltd),Bahamas,Seabourn Cruises (via Seabourn Expeditions),Seabourn Venture,9862023,264,317,120,73,10,132,4,170,26,23000
+SeaDream Yacht Club,Bahamas,SeaDream Cruise Line,SeaDream I,8203438,94,112,100,39,6,56,3,108,14,4333
+SeaDream Yacht Club,Bahamas,SeaDream Cruise Line,SeaDream II,8203440,94,112,100,39,6,56,3,108,14,4333
+RCG-Royal Caribbean Group (via RCCL-Royal Caribbean Cruises Ltd),Bahamas,RCI-Royal Caribbean International,Serenade Of The Seas,9228344,2148,2578,859,35,13,1074,7,293,39,90090
+(NCLH) Norwegian Cruise Line Holdings Ltd,Marshall Islands,(RSSC) Regent Seven Seas Cruises,Seven Seas Explorer,9703150,754,829,552,68,13,375,7,224,31,55254
+(NCLH) Norwegian Cruise Line Holdings Ltd,Marshall Islands,(RSSC) Regent Seven Seas Cruises,Seven Seas Grandeur,9877444,754,829,542,68,13,375,7,223,32,55254
+(NCLH) Norwegian Cruise Line Holdings Ltd,Bahamas,(RSSC) Regent Seven Seas Cruises,Seven Seas Mariner,9210139,708,779,445,60,12,354,5,216,28,48075
+(NCLH) Norwegian Cruise Line Holdings Ltd,Bahamas,(RSSC) Regent Seven Seas Cruises,Seven Seas Navigator,9064126,490,557,345,51,12,245,7,170,24,28803
+(NCLH) Norwegian Cruise Line Holdings Ltd,Marshall Islands,(RSSC) Regent Seven Seas Cruises,Seven Seas Splendor,9807085,754,829,542,68,13,375,7,223,32,55498
+(NCLH) Norwegian Cruise Line Holdings Ltd,Bahamas,(RSSC) Regent Seven Seas Cruises,Seven Seas Voyager,9247144,706,777,447,63,12,353,6,206,29,42363
+"Royal Caribbean Cruises Ltd (RCCL) & Lefebvre Family (Rome, Italy)",Bahamas,Silversea Cruises (via Silversea Expeditions),Silver Cloud,8903923,252,302,217,56,9,126,4,155,21,16927
+"Royal Caribbean Cruises Ltd (RCCL) & Lefebvre Family (Rome, Italy)",Bahamas,Silversea Cruises,Silver Dawn,9857937,576,691,408,59,11,288,8,213,26,40700
+"Royal Caribbean Cruises Ltd (RCCL) & Lefebvre Family (Rome, Italy)",Bahamas,Silversea Cruises (via Silversea Expeditions),Silver Endeavour,9821873,,252,207,,10,110,4,165,25,20449
+"Royal Caribbean Cruises Ltd (RCCL) & Lefebvre Family (Rome, Italy)",Bahamas,Silversea Cruises,Silver Moon,9838618,576,691,408,59,11,288,8,213,26,40700
+"Royal Caribbean Cruises Ltd (RCCL) & Lefebvre Family (Rome, Italy)",Bahamas,Silversea Cruises,Silver Muse,9784350,576,691,408,59,11,288,8,213,26,40700
+"Royal Caribbean Cruises Ltd (RCCL) & Lefebvre Family (Rome, Italy)",Bahamas,Silversea Cruises Ltd USA (via Silversea Expeditions),Silver Nova,9886213,,728,556,63,11,363,4,244,30,54700
+"Royal Caribbean Cruises Ltd (RCCL) & Lefebvre Family (Rome, Italy)",Ecuador,Silversea Cruises (via Silversea Expeditions),Silver Origin,9837937,,102,90,,8,51,2,101,16,5800
+"Royal Caribbean Cruises Ltd (RCCL) & Lefebvre Family (Rome, Italy)",Bahamas,Silversea Cruises Ltd USA (via Silversea Expeditions),Silver Ray,9886225,556,728,,63,11,363,4,244,30,54700
+"Royal Caribbean Cruises Ltd (RCCL) & Lefebvre Family (Rome, Italy)",Bahamas,Silversea Cruises,Silver Shadow,9192167,388,466,302,61,10,194,6,186,24,28258
+"Royal Caribbean Cruises Ltd (RCCL) & Lefebvre Family (Rome, Italy)",Bahamas,Silversea Cruises,Silver Spirit,9437866,608,648,412,56,12,270,8,211,27,39519
+"Royal Caribbean Cruises Ltd (RCCL) & Lefebvre Family (Rome, Italy)",Bahamas,Silversea Cruises,Silver Whisper,9192179,388,466,295,61,10,194,6,186,24,28258
+"Royal Caribbean Cruises Ltd (RCCL) & Lefebvre Family (Rome, Italy)",Bahamas,Silversea Cruises,Silver Wind,8903935,274,355,197,48,9,148,5,155,21,17235
+Carnival Corporation & PLC,Bermuda,Princess Cruise Lines Ltd (USA),Sky Princess,9802396,3668,4610,1411,32,18,1834,10,330,47,145281
+RCG-Royal Caribbean Group (via RCCL-Royal Caribbean Cruises Ltd),Cyprus,RCI-Royal Caribbean International,Spectrum Of The Seas,9778856,4246,4819,1551,35,16,2137,11,347,41,168670
+Saga plc (via Saga Holidays),United Kingdom,Saga Cruises Ltd,Spirit of Adventure,9818084,,999,505,,14,554,6,236,31,58250
+Saga plc (via Saga Holidays),United Kingdom,Saga Cruises Ltd,Spirit of Discovery,9802683,,999,530,,14,554,6,236,31,58250
+InnerSea Discoveries Alaska Inc,USA,UnCruise Adventures,SS Wilderness Legacy,8963703,88,92,35,24,4,44,3,58,12,1472
+Xanterra Parks & Resorts Inc,Bahamas,Windstar Cruises,Star Breeze,8807997,,343,190,38,8,156,4,159,19,12995
+Star Clippers Ltd,Malta,Star Clippers Cruises,Star Clipper,8915445,,170,72,14,4,85,4,111,15,2298
+Star Clippers Ltd,Malta,Star Clippers Cruises,Star Flyer,8915433,,170,72,14,4,85,4,111,15,2298
+Xanterra Parks & Resorts Inc,Bahamas,Windstar Cruises,Star Legend,9008598,,343,190,38,8,156,4,159,19,12995
+Xanterra Parks & Resorts Inc,Bahamas,Windstar Cruises,Star Pride,8707343,,343,190,38,8,156,4,159,19,12995
+GHK-Genting Hong Kong Ltd,Bahamas,Resorts World Cruises (Asia),Star Voyager,9103996,1996,2395,924,32,14,998,7,261,32,77441
+Louis Group Plc (via CRISTAL TRADING OPCO LLC),Liberia,Celestyal Cruises,Sun Bright,7827213,952,1452,406,27,10,476,6,162,26,25611
+Carnival Corporation & PLC,Bermuda,Princess Cruise Lines Ltd (USA),Sun Princess,9863118,4320,5189,1550,34,20,2162,10,345,47,177882
+SunStone Maritime Group AS (via SunStone Ships Inc),Bahamas,Aurora Expeditions Australia,Sylvia Earle,9872327,120,160,74,,8,71,4,104,18,7900
+RCG-Royal Caribbean Group (via RCCL-Royal Caribbean Cruises Ltd),Bahamas,RCI-Royal Caribbean International,Symphony Of The Seas,9744001,5518,6780,2394,36,17,2759,11,361,47,228081
+Global Voyages Inc,Ecuador,Avalon Waterways,Treasure of Galapagos,9578804,,18,10,,3,9,2,31,11,342
+RCG-Royal Caribbean Group (via RCCL-Royal Caribbean Cruises Ltd),Bahamas,RCI-Royal Caribbean International,Utopia Of The Seas,9880001,5668,7958,2290,35,17,2834,11,362,66,236473
+Virgin Voyages Ltd (Virgin Group UK + Bain Capital USA) via VC SHIP TWO LTD,Bahamas,Virgin Cruise Line ,Valiant Lady,9805336,2770,2860,1160,39,17,1408,9,278,38,110000
+Mystic Invest Holding (Portugal),Madeira,Schiffsreisen GmbH (Nicko Cruises Germany),Vasco da Gama-Nicko,8919245,1260,1512,588,37,13,630,5,219,31,55877
+Carnival Corporation & PLC,Bermuda,Carnival UK (via P&O Cruises UK),Ventura,9333175,3078,3727,1250,31,18,1556,9,289,36,116017
+John Waggoner,Bahamas,Victory Cruise Lines USA,Victory 2,9213131,,220,77,54,5,110,4,91,15,4954
+Viking Cruises Ltd,Norway,Viking Ocean Cruises (USA),Viking Jupiter,9796262,,928,465,52,10,464,6,228,29,47861
+Viking Cruises Ltd,Norway,Viking Ocean Cruises (USA),Viking Mars,9833187,,928,465,52,10,464,6,228,29,47842
+Viking Cruises Ltd,Norway,Viking Ocean Cruises (USA),Viking Neptune,9845910,,928,465,52,10,464,6,228,29,47842
+Viking Cruises,Norway,Viking Ocean via Viking Expeditions,Viking Octantis,9863194,,378,260,,7,189,3,203,24,30150
+Viking Cruises Ltd,Norway,Viking Ocean Cruises (USA),Viking Orion,9796250,,928,465,52,10,464,6,228,29,47861
+Viking Cruises,Norway,Viking Ocean via Viking Expeditions,Viking Polaris,9863209,,378,260,,7,189,3,203,24,30150
+Viking Cruises Ltd,Norway,Viking Ocean Cruises (USA),Viking Saturn,9845922,,928,465,52,10,464,6,228,29,47800
+Viking Cruises Ltd,Norway,Viking Ocean Cruises (USA),Viking Sea,9725421,,928,465,52,10,464,6,228,29,47842
+Viking Cruises Ltd,Norway,Viking Ocean Cruises (USA),Viking Sky,9650420,,928,465,52,10,464,6,228,29,47842
+Viking Cruises Ltd,Norway,Viking Ocean Cruises (USA),Viking Star,9650418,,930,465,52,10,464,6,228,29,47842
+Viking Cruises Ltd,Norway,Viking Ocean Cruises (USA),Viking Vela,9852432,,998,465,53,10,499,6,238,31,54300
+Viking Cruises Ltd,Norway,Viking Ocean Cruises (USA),Viking Venus,9833175,,930,465,52,10,464,6,228,29,47842
+RCG-Royal Caribbean Group (via RCCL-Royal Caribbean Cruises Ltd),Bahamas,RCI-Royal Caribbean International,Vision Of The Seas,9116876,2036,2443,765,32,12,1018,5,279,35,78717
+RCG-Royal Caribbean Group (via RCCL-Royal Caribbean Cruises Ltd),Bahamas,RCI-Royal Caribbean International,Voyager Of The Seas,9161716,3416,4099,1180,34,15,1708,9,311,47,137276
+InnerSea Discoveries Alaska Inc,USA,UnCruise Adventures,Wilderness Adventurer,8978667,60,67,25,11,4,30,2,49,11,639
+InnerSea Discoveries Alaska Inc,USA,UnCruise Adventures,Wilderness Discoverer,8859689,76,84,26,9,4,38,3,54,11,683
+InnerSea Discoveries Alaska Inc,USA,UnCruise Adventures,Wilderness Explorer,7641413,74,84,26,12,5,37,3,57,11,910
+Xanterra Parks & Resorts Inc,Bahamas,Windstar Cruises,Wind Spirit,8603509,,163,84,32,5,74,2,134,16,5307
+Xanterra Parks & Resorts Inc,Bahamas,Windstar Cruises,Wind Star,8420878,,178,84,32,5,74,2,134,16,5397
+Xanterra Parks & Resorts Inc,Bahamas,Windstar Cruises,Wind Surf,8700785,,376,178,39,6,171,4,187,20,14745
+RCG-Royal Caribbean Group (via RCCL-Royal Caribbean Cruises Ltd),Bahamas,RCI-Royal Caribbean International,Wonder Of The Seas,9838345,5734,6988,2394,35,17,2874,11,362,64,236857
+Mystic Invest via Mystic Cruises (Portugal),Madeira,"Quark Expeditions, Nicko Cruises",World Explorer,9835719,196,200,130,,8,98,3,126,19,9923
+Mystic Invest Holding via Mystic Cruises USA,Madeira,Atlas Ocean Voyages,World Navigator,9871531,196,200,117,,8,98,3,126,19,9934
+Mystic Invest Holding via Mystic Cruises USA,Madeira,"Nicko Cruises, Atlas Ocean Voyages",World Traveller,9904807,196,200,130,,8,98,3,126,19,9934
+Mystic Invest Holding via Mystic Cruises USA,Madeira,"Nicko Cruises, Atlas Ocean Voyages",World Voyager,9871529,196,200,125,,8,86,3,126,19,9934
+China Merchants Viking Cruises (Viking Cruises + China Merchants Shekou),China,Viking China Coastal Cruise,Zhao Shang Yi Dun-Viking Sun,9725433,,928,465,52,10,464,6,228,29,47842
