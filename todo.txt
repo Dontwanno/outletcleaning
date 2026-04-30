@@ -1,0 +1,41 @@
+carnival victory -> new name
+carnival fascination -> new name
+Empress -> rename
+Grand celebration -> scrapped, rename
+Grand classica -> sold, rename
+Maasdam -> rename
+Advantage pretty -> rename
+Advantage solar -> rename
+sofos -> rename
+
+Cleaned Channel. BIG LETTER and Lookup mistakes with JOIN
+First check for all cruise categories.
+
+Cruises -> +Ferries -> +Cargo
+
+cruises = [
+    'CRUISE',
+    'Cruises',
+    'Cruise',
+    'CRUISE SHIP',
+    'CRUISE SHIPS',
+    'Cruise Ships',
+    'CRUISE LINES',
+    'CRUISE POURING',
+    'DEBITEUR CRUISE'
+]
+
+ferries = [
+    'FERRY',
+    'FERRIES',
+    'Ferries',
+    'DEBITEUR FERRY'
+]
+
+other_ships = [
+    'SHIP SUPPLY',
+    'SHIP SUPPLIES',
+    'Shipping',
+    'DEBITEUR SHIPSUPPLY BENELUX',
+    'DEBITEUR SHIPSUPPLY INTERNATIO'
+]

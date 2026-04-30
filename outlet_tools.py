@@ -19,7 +19,7 @@ def find_imo_in_text(text):
     valid_imo_numbers = [imo for imo in imo_candidates if is_valid_imo(imo)]
     return valid_imo_numbers
 
-def clean_vessel_name(name):
+def clean_outlet_name(name):
     if not name or str(name).lower() == 'nan': 
         return ""
     
@@ -159,18 +159,33 @@ def get_vessel_general_info(vessel_id):
         return f"Request failed: {str(e)}"
 
 if __name__ == "__main__":
-    search_term = "stena superfast"
+    search_term = "PEGASUS"
     
-    raw_data = search_vessel("9317999")
+    raw_data = search_vessel(search_term)
     
     # Pretty print the result so you can see exactly what came back
     print("\n--- Search Results ---")
     result = json.dumps(raw_data, indent=2)
     # get id from the result and print it out
-    vessel_id = raw_data.get("results", [{}])[0].get("id")
-    print(f"Extracted Vessel ID: {vessel_id}")
+    if len(raw_data.get("results", [])) == 0:
+        print("No results found for the search term.")
+        exit()
 
-    gen_info = get_vessel_general_info(vessel_id)
-    print("\n--- General Info ---")
-    print(json.dumps(gen_info, indent=2))
+    else:
+        for vessel in raw_data.get("results", []):
+            #print (Vessel IDs)
+            print(f"Found vessel: {vessel.get('desc', 'N/A')} with IMO: {vessel.get('id', 'N/A')}")
+        
+        # check if all ids are equal. if so proceed, else print not same
+        if all(vessel.get('id') == raw_data['results'][0].get('id') for vessel in raw_data.get("results", [])):
+            print("All results have the same vessel ID. Proceeding to fetch general info...\n")
+
+            vessel_id = raw_data.get("results", [{}])[0].get("id")
+            print(f"Extracted Vessel ID: {vessel_id}")
+
+            gen_info = get_vessel_general_info(vessel_id)
+            print("\n--- General Info ---")
+            print(json.dumps(gen_info, indent=2))
+        else:
+            print("Not all results have the same vessel ID. Cannot proceed with fetching general info.")
 
