@@ -1,9 +1,12 @@
 import argparse
 import json
 import os
+from pprint import pprint
+from time import time, perf_counter
 from typing import Any
 from urllib.parse import unquote
 
+import bs4
 from curl_cffi import requests
 
 
@@ -137,9 +140,9 @@ def find_specification_page_from_imo(data: dict[str, Any], imo: str) -> str | No
 
 
 if __name__ == "__main__":
-
+	t1 = perf_counter()
 	# Keep secrets out of source control by reading from env vars.
-	imo = 9198953
+	imo = 8716899
 	verbose = False
 	# query = "STENA SUPERFAST VIII"
 	query = imo
@@ -191,14 +194,29 @@ if __name__ == "__main__":
 		session=active_session,
 	)
 
-	print(data)
+	t2 = perf_counter()
+	print(f"Autocomplete request completed in {t2 - t1:.2f} seconds.")
 
+	# print(data)
 
-	# if imo:
-	# 	spec_url = find_specification_page_from_imo(data, imo)
-	# 	if spec_url:
-	# 		print(spec_url)
-	# 	else:
-	# 		raise SystemExit(f"No exact IMO match found for {imo}.")
-	# else:
-	# 	print(json.dumps(data, indent=2, ensure_ascii=False))
+	url = "https://www.marinetraffic.org" + data['vessels'][0]['link']
+
+	req = requests.get(url)
+	soup = bs4.BeautifulSoup(req.text, "html.parser")
+	# Search text for content of: <td id="ship-info__ship-manager__name-of-company"><b>STENA LINE LTD</b></td>
+
+	# Find all tables with that class
+	tables = soup.find_all("table", class_="ship-owner-manager-ism-info__table")
+
+	ship_data = {}
+
+	for table in tables:
+		for row in table.find_all("tr"):
+			cells = row.find_all(["td", "th"])
+			if len(cells) >= 2:
+				# Use the first cell as key, second as value
+				key = cells[0].get_text(strip=True).replace(":", "")
+				value = cells[1].get_text(strip=True)
+				ship_data[key] = value
+
+	pprint(ship_data)

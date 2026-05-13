@@ -1,7 +1,7 @@
 import requests
 import bs4
 from pprint import pprint
-url = "https://www.marinetraffic.org/ship-owner-manager-ism-data/STENA-SUPERFAST-VIII/9198953/235089436"
+url = "https://www.marinetraffic.org/ship-owner-manager-ism-data/VALENTE/9288863/1"
 
 req = requests.get(url)
 soup = bs4.BeautifulSoup(req.text, "html.parser")

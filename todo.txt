@@ -39,3 +39,10 @@ other_ships = [
     'DEBITEUR SHIPSUPPLY BENELUX',
     'DEBITEUR SHIPSUPPLY INTERNATIO'
 ]
+
+Correct place to save: 
+potential_outlet_matches, 
+watch naming, like cleaned to stripped 
+scraped_cruisemapper
+
+hitvariable for workspace (prod/dev) for tables

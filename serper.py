@@ -52,6 +52,6 @@ def serper_batch_imo_search(vessel_names):
     return results_list
 
 if __name__ == "__main__":
-    vessel_names = ["OCEAN VICTORY (B3) - USHUAIA", "STENA SUPERFAST VIII"]
+    vessel_names = ["new ambition DEBITEUR SHIPSUPPLY BENELUX"]
     results = serper_batch_imo_search(vessel_names)
     print(results)
